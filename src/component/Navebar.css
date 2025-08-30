@@ -1,0 +1,14 @@
+li{
+    margin: top;
+    color: brown;
+}
+nav{
+    position: sticky; top: 0;
+}
+nav ul{
+    display: flex;
+}
+nav li{
+    padding: 20px;
+
+}
